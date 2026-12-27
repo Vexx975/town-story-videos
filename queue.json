@@ -4,7 +4,8 @@
     "privacy": "public",
     "made_for_kids": false,
     "first_post": "04:00 America/New_York",
-    "max_per_day": 20
+    "max_per_day": 20,
+    "auto_posts_per_day": 1
   },
   "videos": [
     {
@@ -25,8 +26,10 @@
       "name": "one_thousand_words",
       "title": "In This Town You Only Get 1,000 Words",
       "description": "One thousand words, then you go silent forever. Nora has one left... and she uses it on Theo.\n\nWhat would your last word be? Comment it!\n\n#roblox #shorts #inthistown",
-      "status": "posting"
+      "status": "sent_to_owner",
+      "note": "Windsor refused the upload on 2026-12-26 (trial: 1 upload a day); nothing was uploaded. File sent to the owner."
     }
   ],
-  "if_posting_is_blocked": "The owner posts by hand. As EACH video is finished, send the file to them right away (SendUserFile, status proactive, so it reaches their phone) with a one-line reminder that it is ready to post, plus the title, the description, and: Public, NOT made for kids. Set the entry to 'sent_to_owner', which is never auto-posted. Change it to 'posted' when they say they posted it or it shows on the channel. If auto-posting works again, only 'ready' entries are posted."
+  "if_posting_is_blocked": "The owner posts by hand. As EACH video is finished, send the file to them right away (SendUserFile, status proactive, so it reaches their phone) with a one-line reminder that it is ready to post, plus the title, the description, and: Public, NOT made for kids. Set the entry to 'sent_to_owner', which is never auto-posted. Change it to 'posted' when they say they posted it or it shows on the channel. If auto-posting works again, only 'ready' entries are posted.",
+  "upload_limit": "Windsor's free trial allows 1 upload a day (resets 3 AM Eastern). So one new video a day is set to 'ready' for the 6 AM auto-post, and every other one is sent to the owner to post ('sent_to_owner'). Paid plans allow up to 100 a day; if the owner upgrades, go back to 'ready' for all."
 }
