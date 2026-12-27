@@ -105,6 +105,14 @@
       "description": "When that song plays, everybody pays up in snacks. Nobody has ever seen the driver's face. Then Jax opens the back door.\n\nCookies or chips? Comment it!\n\n#roblox #shorts",
       "caption": "In This Hood, The Ice Cream Truck Runs The Block 🍦 Cookies or chips? #roblox #shorts",
       "status": "sent_to_owner"
+    },
+    {
+      "name": "blockdog",
+      "title": "In This Hood, Never Lose The Block's Dog",
+      "description": "Jett had one job: hold the leash. Now the whole block is looking for Biscuit, and Grandma wants her back by sunrise.\n\nBiscuit or Princess? Comment it!\n\n#roblox #shorts",
+      "caption": "In This Hood, Never Lose The Block's Dog 🐶 Biscuit or Princess? #roblox #shorts",
+      "status": "ready",
+      "note": "Posts by itself Monday 2026-12-28 at 6 AM Eastern. The owner was told not to post it by hand."
     }
   ],
   "if_posting_is_blocked": "The owner posts by hand. As EACH video is finished, send the file to them right away (SendUserFile, status proactive, so it reaches their phone) with a one-line reminder that it is ready to post, plus the title, the description, and: Public, NOT made for kids. Set the entry to 'sent_to_owner', which is never auto-posted. Change it to 'posted' when they say they posted it or it shows on the channel. If auto-posting works again, only 'ready' entries are posted.",
