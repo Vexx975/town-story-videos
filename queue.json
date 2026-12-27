@@ -4,7 +4,7 @@
     "privacy": "public",
     "made_for_kids": false,
     "first_post": "04:00 America/New_York",
-    "max_per_day": 20,
+    "max_per_day": 5,
     "auto_posts_per_day": 1
   },
   "videos": [
