@@ -29,6 +29,13 @@
       "status": "sent_to_owner",
       "note": "Windsor refused the upload on 2026-12-26 (trial: 1 upload a day); nothing was uploaded. File sent to the owner.",
       "caption": "In This Town You Only Get 1,000 Words 🤐 What would your last word be? #roblox #shorts"
+    },
+    {
+      "name": "lies_make_you_sink",
+      "title": "In This Town Every Lie Makes You Sink",
+      "description": "Every lie pulls you into the floor. Remy lies about everything... until his little sister breaks the principal's lamp.\n\nWhat lie would make you sink? Comment it!\n\n#roblox #shorts",
+      "caption": "In This Town Every Lie Makes You Sink 😳 What lie would make YOU sink? #roblox #shorts",
+      "status": "sent_to_owner"
     }
   ],
   "if_posting_is_blocked": "The owner posts by hand. As EACH video is finished, send the file to them right away (SendUserFile, status proactive, so it reaches their phone) with a one-line reminder that it is ready to post, plus the title, the description, and: Public, NOT made for kids. Set the entry to 'sent_to_owner', which is never auto-posted. Change it to 'posted' when they say they posted it or it shows on the channel. If auto-posting works again, only 'ready' entries are posted.",
