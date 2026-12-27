@@ -62,6 +62,14 @@
       "caption": "Nobody Believed Him ☁️ This Town Floats In The Sky (Part 2) #roblox #shorts #skytown",
       "status": "sent_to_owner",
       "note": "Post after part 1."
+    },
+    {
+      "name": "fight_club",
+      "title": "In This Hood, There's A Secret Fight Club Under The School",
+      "description": "Grandma's gang vs the Skull Crushers. Jax has to fight Tank: a hundred wins, zero losses.\n\nTeam Grandma or Team Skull? Comment it!\n\n#roblox #inthishood",
+      "caption": "There's A Secret Fight Club Under The School 🥊 Team Grandma or Team Skull? #roblox #inthishood",
+      "status": "sent_to_owner",
+      "note": "Owner posts it at noon Eastern on Sunday 2026-12-27."
     }
   ],
   "if_posting_is_blocked": "The owner posts by hand. As EACH video is finished, send the file to them right away (SendUserFile, status proactive, so it reaches their phone) with a one-line reminder that it is ready to post, plus the title, the description, and: Public, NOT made for kids. Set the entry to 'sent_to_owner', which is never auto-posted. Change it to 'posted' when they say they posted it or it shows on the channel. If auto-posting works again, only 'ready' entries are posted.",
