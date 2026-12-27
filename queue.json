@@ -84,6 +84,13 @@
       "description": "The last kid out never comes out. Then Jax's little sister gets left inside.\n\nWould you go back in? Comment it!\n\n#roblox #shorts",
       "caption": "In This Town, Never Be The Last Kid Out Of School 🏫 Would you go back in? #roblox #shorts",
       "status": "sent_to_owner"
+    },
+    {
+      "name": "detention",
+      "title": "In This Town, Never Get Detention",
+      "description": "Get detention, and the principal locks you in the basement. Jax got detention on purpose.\n\nWould you go back for him? Comment it!\n\n#roblox #shorts",
+      "caption": "In This Town, Never Get Detention 😈 Would you go back for him? #roblox #shorts",
+      "status": "sent_to_owner"
     }
   ],
   "if_posting_is_blocked": "The owner posts by hand. As EACH video is finished, send the file to them right away (SendUserFile, status proactive, so it reaches their phone) with a one-line reminder that it is ready to post, plus the title, the description, and: Public, NOT made for kids. Set the entry to 'sent_to_owner', which is never auto-posted. Change it to 'posted' when they say they posted it or it shows on the channel. If auto-posting works again, only 'ready' entries are posted.",
