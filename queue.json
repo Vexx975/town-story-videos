@@ -1,0 +1,7 @@
+{
+  "_doc": "Posting list. Post only entries with status 'ready', top to bottom, then set 'posted' with the date and video id. 'review' = made but not approved. Never post an entry twice.",
+  "settings": {"privacy": "public", "made_for_kids": true, "first_post": "06:00 America/New_York", "max_per_day": 10},
+  "videos": [
+    {"name": "one_hundred_jumps", "title": "In This Town You Only Get 100 Jumps", "status": "posted", "note": "uploaded by the channel owner"}
+  ]
+}
