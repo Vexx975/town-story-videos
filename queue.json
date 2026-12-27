@@ -2,7 +2,7 @@
   "_doc": "Posting list. Post only entries with status 'ready', top to bottom, then set 'posted' with the date and video id. 'review' = made but not approved. Never post an entry twice.",
   "settings": {
     "privacy": "public",
-    "made_for_kids": true,
+    "made_for_kids": false,
     "first_post": "04:00 America/New_York",
     "max_per_day": 20
   },
@@ -22,5 +22,5 @@
       "video_id": "2dE1EIYvaV4"
     }
   ],
-  "if_posting_is_blocked": "The owner posts by hand. As EACH video is finished, send the file to them right away (SendUserFile, status proactive, so it reaches their phone) with a one-line reminder that it is ready to post, plus the title, the description, and: Public, made for kids. Set the entry to 'sent_to_owner', which is never auto-posted. Change it to 'posted' when they say they posted it or it shows on the channel. If auto-posting works again, only 'ready' entries are posted."
+  "if_posting_is_blocked": "The owner posts by hand. As EACH video is finished, send the file to them right away (SendUserFile, status proactive, so it reaches their phone) with a one-line reminder that it is ready to post, plus the title, the description, and: Public, NOT made for kids. Set the entry to 'sent_to_owner', which is never auto-posted. Change it to 'posted' when they say they posted it or it shows on the channel. If auto-posting works again, only 'ready' entries are posted."
 }
