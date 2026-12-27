@@ -121,6 +121,14 @@
       "caption": "In This Town, The Moon Talks 🌙 (Part 1) Would you answer? #roblox #shorts #themoontalks",
       "status": "sent_to_owner",
       "note": "Post before moon_part_2."
+    },
+    {
+      "name": "moon_part_2",
+      "title": "In This Town, The Moon Talks (Part 2)",
+      "description": "The moon told Jax to come to the school at midnight. Alone. So Jax brought Jett.\n\nIs Milo ok? Comment it! Part 3 is next.\n\n#roblox #shorts #themoontalks",
+      "caption": "In This Town, The Moon Talks 🌙 (Part 2) Is Milo ok? #roblox #shorts #themoontalks",
+      "status": "sent_to_owner",
+      "note": "Post after moon_part_1."
     }
   ],
   "if_posting_is_blocked": "The owner posts by hand. As EACH video is finished, send the file to them right away (SendUserFile, status proactive, so it reaches their phone) with a one-line reminder that it is ready to post, plus the title, the description, and: Public, NOT made for kids. Set the entry to 'sent_to_owner', which is never auto-posted. Change it to 'posted' when they say they posted it or it shows on the channel. If auto-posting works again, only 'ready' entries are posted.",
