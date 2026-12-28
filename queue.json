@@ -147,6 +147,13 @@
       "caption": "In This Town, Everybody Got Muscles But Me 💪 Muscles or popcorn? #roblox #shorts",
       "status": "ready",
       "note": "Posts by itself Tuesday 2026-12-29 at 6 AM Eastern. The owner was told not to post it by hand."
+    },
+    {
+      "name": "yawn",
+      "title": "In This Town, It's Illegal To Yawn",
+      "description": "One yawn and the yawn cops take you away. Then Jett yawned in math class, so Jax went to break him out.\n\nDid you yawn? Be honest in the comments!\n\n#roblox #shorts",
+      "caption": "In This Town, It's Illegal To Yawn 🥱 Did you just yawn? #roblox #shorts",
+      "status": "sent_to_owner"
     }
   ],
   "if_posting_is_blocked": "The owner posts by hand. As EACH video is finished, send the file to them right away (SendUserFile, status proactive, so it reaches their phone) with a one-line reminder that it is ready to post, plus the title, the description, and: Public, NOT made for kids. Set the entry to 'sent_to_owner', which is never auto-posted. Change it to 'posted' when they say they posted it or it shows on the channel. If auto-posting works again, only 'ready' entries are posted.",
