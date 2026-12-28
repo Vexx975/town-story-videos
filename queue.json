@@ -175,6 +175,13 @@
       "description": "Jax's baby brother is a giant, Dad fits in a shoe, and Grandma lives on his shoulder. Tomorrow she turns one hundred.\n\nBe a giant or be tiny? Comment it!\n\n#roblox #shorts",
       "caption": "In This Town, You Get Smaller Every Birthday 🎂 Be a giant or be tiny? #roblox #shorts",
       "status": "sent_to_owner"
+    },
+    {
+      "name": "shoes",
+      "title": "In This Hood, The Cleanest Shoes Is The Boss",
+      "description": "Jax got brand new white shoes and only had to walk one block to become the boss. Then he heard a puppy stuck in the mud.\n\nShoes or puppy? Comment it!\n\n#roblox #shorts",
+      "caption": "In This Hood, The Cleanest Shoes Is The Boss 👟 Shoes or puppy? #roblox #shorts",
+      "status": "sent_to_owner"
     }
   ],
   "if_posting_is_blocked": "The owner posts by hand. As EACH video is finished, send the file to them right away (SendUserFile, status proactive, so it reaches their phone) with a one-line reminder that it is ready to post, plus the title, the description, and: Public, NOT made for kids. Set the entry to 'sent_to_owner', which is never auto-posted. Change it to 'posted' when they say they posted it or it shows on the channel. If auto-posting works again, only 'ready' entries are posted.",
