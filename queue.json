@@ -129,6 +129,14 @@
       "caption": "In This Town, The Moon Talks 🌙 (Part 2) Is Milo ok? #roblox #shorts #themoontalks",
       "status": "sent_to_owner",
       "note": "Post after moon_part_1."
+    },
+    {
+      "name": "goodbye_part_2",
+      "title": "In This Town, Never Say Goodbye (Part 2)",
+      "description": "Milo tried to bring the bus driver back. He brought the mean principal back instead, and the principal is wearing earmuffs.\n\nWould you bring Jett back? Comment it!\n\n#roblox #shorts #saygoodbye",
+      "caption": "In This Town, Never Say Goodbye 👋 (Part 2) Bring Jett back? #roblox #shorts #saygoodbye",
+      "status": "sent_to_owner",
+      "note": "Post after Never Say Goodbye part 1."
     }
   ],
   "if_posting_is_blocked": "The owner posts by hand. As EACH video is finished, send the file to them right away (SendUserFile, status proactive, so it reaches their phone) with a one-line reminder that it is ready to post, plus the title, the description, and: Public, NOT made for kids. Set the entry to 'sent_to_owner', which is never auto-posted. Change it to 'posted' when they say they posted it or it shows on the channel. If auto-posting works again, only 'ready' entries are posted.",
