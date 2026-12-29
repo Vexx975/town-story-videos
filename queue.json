@@ -193,10 +193,12 @@
     {
       "name": "sky_town_3",
       "title": "This Town Floats In The Sky (Part 3)",
-      "description": "Post after parts 1 and 2. The town is almost at the bottom, and nobody listens to Jax. So Jax stops yelling and just lets go.\n\nWould you let go? Comment yes or no!\n\n#roblox #shorts #skytown",
+      "description": "The town is almost at the bottom, and nobody listens to Jax. So Jax stops yelling and just lets go.\n\nWould you let go? Comment yes or no!\n\n#roblox #shorts #skytown",
       "caption": "He Just Let Go ☁️ This Town Floats In The Sky (Part 3) #roblox #shorts #skytown",
       "status": "sent_to_owner",
-      "note": "Post after part 2."
+      "note": "Post after part 2.",
+      "series": "sky_town",
+      "part": 3
     }
   ],
   "if_posting_is_blocked": "The owner posts by hand. As EACH video is finished, send the file to them right away (SendUserFile, status proactive, so it reaches their phone) with a one-line reminder that it is ready to post, plus the title, the description, and: Public, NOT made for kids. Set the entry to 'sent_to_owner', which is never auto-posted. Change it to 'posted' when they say they posted it or it shows on the channel. If auto-posting works again, only 'ready' entries are posted.",
