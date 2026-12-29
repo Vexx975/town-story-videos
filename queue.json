@@ -145,8 +145,9 @@
       "title": "In This Town, Everybody Got Muscles But Me",
       "description": "Free popcorn made the whole town huge. Everybody except Jax. Then the machine wouldn't turn off, and nobody big could reach the button.\n\nMuscles or popcorn? Comment it!\n\n#roblox #shorts",
       "caption": "In This Town, Everybody Got Muscles But Me 💪 Muscles or popcorn? #roblox #shorts",
-      "status": "posting",
-      "note": "Posts by itself Tuesday 2026-12-29 at 6 AM Eastern. The owner was told not to post it by hand."
+      "status": "posted",
+      "posted": "2026-12-29",
+      "video_id": "5aGYwa91zJg"
     },
     {
       "name": "yawn",
@@ -205,8 +206,8 @@
       "title": "In This Town, When The Wi-Fi Goes Out, Everybody Lags",
       "description": "Mom has been pouring juice for nine hours, the bus is frozen in the air, and Jax only has one bar left. But why did Grandma never lag?\n\nHow many bars do you have left? Comment it!\n\n#roblox #shorts",
       "caption": "In This Town, When The Wi-Fi Goes Out, Everybody Lags 📶 How many bars left? #roblox #shorts",
-      "status": "next_ready",
-      "note": "Hold for the 6 AM Eastern auto-post on Wednesday 2026-12-30: change to ready once muscles is posted."
+      "status": "ready",
+      "note": "Posts by itself Wednesday 2026-12-30 at 6 AM Eastern. The owner was told not to post it by hand."
     }
   ],
   "if_posting_is_blocked": "The owner posts by hand. As EACH video is finished, send the file to them right away (SendUserFile, status proactive, so it reaches their phone) with a one-line reminder that it is ready to post, plus the title, the description, and: Public, NOT made for kids. Set the entry to 'sent_to_owner', which is never auto-posted. Change it to 'posted' when they say they posted it or it shows on the channel. If auto-posting works again, only 'ready' entries are posted.",
