@@ -222,6 +222,14 @@
       "caption": "In This Town, Everybody Has A Battery 🔋 What's yours at right now? #roblox #shorts",
       "status": "next_ready",
       "note": "Hold for the 6 AM Eastern auto-post on Friday 2027-01-01: change to ready once midnight is posted. The owner was told not to post it by hand."
+    },
+    {
+      "name": "midnight",
+      "title": "In This Town, If You Sleep Through Midnight, You're Stuck In Last Year",
+      "description": "Ten seconds left, and Jett will not wake up. Jax gets them over the line, but who is still stuck in last year?\n\n$1 pizza or 2027? Comment it!\n\n#roblox #shorts",
+      "caption": "In This Town, Never Sleep Through Midnight 🎆 Pizza or 2027? #roblox #shorts",
+      "status": "ready",
+      "note": "Posts by itself Thursday 2026-12-31 at 6 AM Eastern (New Year's Eve). The owner was told not to post it by hand."
     }
   ],
   "if_posting_is_blocked": "The owner posts by hand. As EACH video is finished, send the file to them right away (SendUserFile, status proactive, so it reaches their phone) with a one-line reminder that it is ready to post, plus the title, the description, and: Public, NOT made for kids. Set the entry to 'sent_to_owner', which is never auto-posted. Change it to 'posted' when they say they posted it or it shows on the channel. If auto-posting works again, only 'ready' entries are posted.",
