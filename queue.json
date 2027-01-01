@@ -231,6 +231,14 @@
       "status": "posted",
       "posted": "2026-12-31",
       "video_id": "sPuqPG9vYMg"
+    },
+    {
+      "name": "lava",
+      "title": "In This Town, The Floor Turns To Lava At 3 O'Clock",
+      "description": "Ten seconds to climb on something, and Jett took the last trash can. But why is Grandma swimming in it?\n\nSoup or lava? Comment it!\n\n#roblox #shorts",
+      "caption": "In This Town, The Floor Turns To Lava At 3 O'Clock 🌋 Soup or lava? #roblox #shorts",
+      "status": "next_ready",
+      "note": "Hold for the 6 AM Eastern auto-post on Saturday 2027-01-02: change to ready once battery is posted. The owner was told not to post it by hand."
     }
   ],
   "if_posting_is_blocked": "The owner posts by hand. As EACH video is finished, send the file to them right away (SendUserFile, status proactive, so it reaches their phone) with a one-line reminder that it is ready to post, plus the title, the description, and: Public, NOT made for kids. Set the entry to 'sent_to_owner', which is never auto-posted. Change it to 'posted' when they say they posted it or it shows on the channel. If auto-posting works again, only 'ready' entries are posted.",
